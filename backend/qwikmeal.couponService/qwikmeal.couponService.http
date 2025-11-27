@@ -1,0 +1,6 @@
+@qwikmeal.couponService_HostAddress = http://localhost:5151
+
+GET {{qwikmeal.couponService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
